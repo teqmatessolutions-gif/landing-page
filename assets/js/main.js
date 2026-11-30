@@ -215,16 +215,55 @@
   if (serviceDetailsPage) {
     const serviceContent = {
       'custom-software': {
-        title: 'From Idea to Scalable Digital Product',
+        title: 'Custom Software Development in Wayanad, Kerala',
         image: 'assets/img/services.jpg',
         description: `
-          <p>Custom software development is our core offering. We build solutions from the ground up to meet your specific business needs, acting as your technology partner to turn a concept into a successful, scalable digital product.</p>
+          <p>Custom software development is our primary expertise. Headquartered in Wayanad, Kerala, TeqMates builds bespoke digital solutions from the ground up to solve complex operational challenges, driving measurable business growth.</p>
           <ul>
-            <li><i class="bi bi-check-circle"></i> <strong>Web Application Development:</strong> Creating powerful applications that run in a web browser, such as customer portals, e-commerce platforms, and SaaS products.</li>
-            <li><i class="bi bi-check-circle"></i> <strong>Mobile App Development:</strong> Designing native (iOS/Android) and cross-platform mobile apps for smartphones and tablets.</li>
-            <li><i class="bi bi-check-circle"></i> <strong>Enterprise Software Solutions:</strong> Building comprehensive software like CRM and ERP systems to help large organizations manage operations and automate processes.</li>
+            <li><i class="bi bi-check-circle"></i> <strong>Enterprise Web Platforms:</strong> Scalable, secure web platforms and marketplaces like Kozmocart.</li>
+            <li><i class="bi bi-check-circle"></i> <strong>SaaS Product Engineering:</strong> Multi-tenant SaaS architectures like Hosto PMS and eMenu QR.</li>
+            <li><i class="bi bi-check-circle"></i> <strong>Custom ERP & Automation:</strong> Tailored internal business systems replacing manual spreadsheets and disconnected tools.</li>
           </ul>
-          <p>Our collaborative approach, combined with Agile and DevOps methodologies, ensures transparency and delivers targeted results. We select the right technologies to fit your requirements, ensuring a timely and cost-effective delivery.</p>
+          <p>Our collaborative approach, combined with Agile methodologies, ensures maximum transparency, security, and velocity.</p>
+        `
+      },
+      'mobile-app': {
+        title: 'Mobile App Development (iOS & Android)',
+        image: 'assets/img/portfolio/pommastore.svg',
+        description: `
+          <p>We create beautiful, high-performance mobile applications for iOS and Android devices that keep users engaged and drive customer conversions.</p>
+          <ul>
+            <li><i class="bi bi-check-circle"></i> <strong>Native iOS & Android Apps:</strong> Built with Swift, Kotlin, Flutter, or React Native for maximum speed and smooth 60fps animations.</li>
+            <li><i class="bi bi-check-circle"></i> <strong>E-Commerce Shopping Apps:</strong> Omnichannel retail apps featuring instant 1-click checkout, payment gateways, and order push notifications (like Pommastore).</li>
+            <li><i class="bi bi-check-circle"></i> <strong>Hospitality & Staff Apps:</strong> Front-desk, room service, and guest management companion apps.</li>
+            <li><i class="bi bi-check-circle"></i> <strong>App Store Deployment:</strong> Complete setup and approval support on Apple App Store and Google Play Store.</li>
+          </ul>
+        `
+      },
+      'desktop-app': {
+        title: 'Desktop Application Development (Windows & macOS)',
+        image: 'assets/img/features.png',
+        description: `
+          <p>We engineer secure, ultra-reliable desktop applications designed for demanding enterprise workflows, hardware connectivity, and offline-first performance.</p>
+          <ul>
+            <li><i class="bi bi-check-circle"></i> <strong>Cross-Platform Desktop Apps:</strong> Built with Electron, .NET, and Qt for Windows, macOS, and Linux.</li>
+            <li><i class="bi bi-check-circle"></i> <strong>Hardware & Peripheral Integration:</strong> Seamless connectivity with thermal receipt printers, barcode/QR scanners, weight scales, and cash drawers.</li>
+            <li><i class="bi bi-check-circle"></i> <strong>Offline-First Architecture:</strong> Full operational capability without active internet, with background cloud auto-synchronization when back online.</li>
+            <li><i class="bi bi-check-circle"></i> <strong>High-Performance Processing:</strong> Local database caching (SQLite, PostgreSQL) for high-speed counter billing and inventory crunching.</li>
+          </ul>
+        `
+      },
+      'cloud-solutions': {
+        title: 'Cloud-Based Solutions & SaaS Engineering',
+        image: 'assets/img/portfolio/hosto.svg',
+        description: `
+          <p>Empower your organization with highly available, auto-scaling cloud-based solutions built on AWS, Microsoft Azure, and Google Cloud Platform.</p>
+          <ul>
+            <li><i class="bi bi-check-circle"></i> <strong>Cloud-Native Architecture:</strong> Modern microservices, serverless functions, and containerized deployments using Docker and Kubernetes.</li>
+            <li><i class="bi bi-check-circle"></i> <strong>Multi-Tenant SaaS Systems:</strong> Scalable SaaS design with tenant isolation, flexible subscription billing, and automated backups (demonstrated by Hosto PMS).</li>
+            <li><i class="bi bi-check-circle"></i> <strong>Cloud Migration:</strong> Seamless transition of legacy on-premises databases and systems to secure, encrypted cloud infrastructure.</li>
+            <li><i class="bi bi-check-circle"></i> <strong>API Development & Integration:</strong> Secure RESTful and GraphQL APIs connecting disparate software systems into one unified ecosystem.</li>
+          </ul>
         `
       },
       'tech-consulting': {
