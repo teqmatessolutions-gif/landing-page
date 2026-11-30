@@ -148,6 +148,7 @@
         "@id": "https://hostoapp.com/#software",
         "name": "Hosto - Hospitality Management App",
         "url": "https://hostoapp.com",
+        "image": "https://teqmates.in/assets/img/portfolio/hosto.svg",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web, Cloud, iOS, Android",
         "description": "Cloud-based Property Management System (PMS) and resort management software for hotels, resorts, homestays, and serviced apartments.",
@@ -171,6 +172,7 @@
         "@id": "https://emenu.hosto.app/#software",
         "name": "eMenu by Hosto - Digital QR Menu",
         "url": "https://emenu.hosto.app",
+        "image": "https://teqmates.in/assets/img/portfolio/emenu.svg",
         "applicationCategory": "RestaurantApplication",
         "operatingSystem": "Web, iOS, Android Browser",
         "description": "Smart contactless digital QR menu and direct ordering system for restaurants, cafes, hotels, and resort dining.",
@@ -184,22 +186,28 @@
         }
       },
       {
-        "@type": "Product",
-        "@id": "https://kozmocart.com/#product",
+        "@type": "SoftwareApplication",
+        "@id": "https://kozmocart.com/#software",
         "name": "Kozmocart E-Commerce Platform",
         "url": "https://kozmocart.com",
+        "image": "https://teqmates.in/assets/img/portfolio/kozmocart.svg",
+        "applicationCategory": "ShoppingApplication",
+        "operatingSystem": "Web, Mobile Browser",
         "description": "Full-featured modern online shopping and marketplace platform built and maintained by TeqMates.",
-        "provider": {
+        "author": {
           "@id": "https://teqmates.in/#organization"
         }
       },
       {
-        "@type": "Product",
-        "@id": "https://pommastore.com/#product",
+        "@type": "SoftwareApplication",
+        "@id": "https://pommastore.com/#software",
         "name": "Pommastore Web & Mobile App",
         "url": "https://pommastore.com",
+        "image": "https://teqmates.in/assets/img/portfolio/pommastore.svg",
+        "applicationCategory": "ShoppingApplication",
+        "operatingSystem": "Web, iOS, Android",
         "description": "Omnichannel e-commerce web platform and native mobile shopping applications for iOS and Android.",
-        "provider": {
+        "author": {
           "@id": "https://teqmates.in/#organization"
         }
       },
@@ -296,10 +304,17 @@
       display: flex;
       flex-direction: column;
       height: 100%;
+      cursor: pointer;
     }
     .saas-card:hover {
       transform: translateY(-6px);
       box-shadow: 0 18px 45px rgba(0, 0, 0, 0.12);
+    }
+    .saas-card:hover h3 a {
+      color: #00aa6c !important;
+    }
+    .saas-card:hover .portfolio-img img {
+      transform: scale(1.05);
     }
     .saas-badge {
       display: inline-flex;
@@ -793,16 +808,20 @@
 
           <!-- Product 1: Hosto -->
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="saas-card">
-              <div class="portfolio-img" style="height: 270px; overflow: hidden; position: relative; background: #0a192f;">
-                <img src="assets/img/portfolio/hosto.svg" class="img-fluid" alt="Hosto Cloud Hospitality and Resort Management App" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
-              </div>
+            <div class="saas-card position-relative">
+              <a href="https://hostoapp.com" target="_blank" rel="noopener" class="d-block" style="text-decoration: none;">
+                <div class="portfolio-img" style="height: 270px; overflow: hidden; position: relative; background: #0a192f;">
+                  <img src="assets/img/portfolio/hosto.svg" class="img-fluid" alt="Hosto Cloud Hospitality and Resort Management App" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
+                </div>
+              </a>
               <div style="padding: 32px; display: flex; flex-direction: column; flex-grow: 1;">
                 <div class="d-flex align-items-center gap-2 mb-3">
                   <span class="saas-badge badge-saas"><i class="bi bi-clouds-fill me-1"></i> SaaS Platform</span>
                   <span class="saas-badge" style="background: #e0f2fe; color: #0284c7;"><i class="bi bi-building me-1"></i> Hospitality Tech</span>
                 </div>
-                <h3 style="font-weight: 800; font-size: 1.55rem; color: #012970; margin-bottom: 12px;">Hosto - Cloud Hospitality &amp; Resort Management App</h3>
+                <h3 style="font-weight: 800; font-size: 1.55rem; margin-bottom: 12px;">
+                  <a href="https://hostoapp.com" target="_blank" rel="noopener" class="stretched-link" style="color: #012970; text-decoration: none;">Hosto - Cloud Hospitality &amp; Resort Management App</a>
+                </h3>
                 <p style="color: #475569; line-height: 1.7; font-size: 0.98rem; margin-bottom: 20px;">
                   An all-in-one cloud Property Management System (PMS) purpose-built for hotels, luxury resorts, homestays, and serviced apartments. Seamlessly manages direct bookings, express front-desk check-in, automated housekeeping, restaurant POS billing, and multi-property analytics from one dashboard.
                 </p>
@@ -816,7 +835,7 @@
                   </ul>
                 </div>
 
-                <div class="mt-auto pt-3 d-flex flex-wrap gap-2 align-items-center">
+                <div class="mt-auto pt-3 d-flex flex-wrap gap-2 align-items-center" style="position: relative; z-index: 2;">
                   <a href="https://hostoapp.com" target="_blank" rel="noopener" class="btn-saas-primary">
                     <span>Visit hostoapp.com</span> <i class="bi bi-box-arrow-up-right"></i>
                   </a>
@@ -830,16 +849,20 @@
 
           <!-- Product 2: eMenu -->
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="saas-card">
-              <div class="portfolio-img" style="height: 270px; overflow: hidden; position: relative; background: #180e29;">
-                <img src="assets/img/portfolio/emenu.svg" class="img-fluid" alt="eMenu Smart Contactless Digital QR Menu App" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
-              </div>
+            <div class="saas-card position-relative">
+              <a href="https://emenu.hosto.app" target="_blank" rel="noopener" class="d-block" style="text-decoration: none;">
+                <div class="portfolio-img" style="height: 270px; overflow: hidden; position: relative; background: #180e29;">
+                  <img src="assets/img/portfolio/emenu.svg" class="img-fluid" alt="eMenu Smart Contactless Digital QR Menu App" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
+                </div>
+              </a>
               <div style="padding: 32px; display: flex; flex-direction: column; flex-grow: 1;">
                 <div class="d-flex align-items-center gap-2 mb-3">
                   <span class="saas-badge badge-menu"><i class="bi bi-qr-code me-1"></i> QR Digital Menu</span>
                   <span class="saas-badge" style="background: #fef3c7; color: #b45309;"><i class="bi bi-cup-hot me-1"></i> F&amp;B SaaS</span>
                 </div>
-                <h3 style="font-weight: 800; font-size: 1.55rem; color: #012970; margin-bottom: 12px;">eMenu by Hosto - Smart Contactless Digital QR Menu</h3>
+                <h3 style="font-weight: 800; font-size: 1.55rem; margin-bottom: 12px;">
+                  <a href="https://emenu.hosto.app" target="_blank" rel="noopener" class="stretched-link" style="color: #012970; text-decoration: none;">eMenu by Hosto - Smart Contactless Digital QR Menu</a>
+                </h3>
                 <p style="color: #475569; line-height: 1.7; font-size: 0.98rem; margin-bottom: 20px;">
                   Modern contactless digital menu and table-ordering platform for restaurants, cafes, bars, and resorts. Eliminates paper menu reprint expenses, highlights chef specials with high-res photos, and enables instant smartphone browsing with zero app downloads.
                 </p>
@@ -853,7 +876,7 @@
                   </ul>
                 </div>
 
-                <div class="mt-auto pt-3 d-flex flex-wrap gap-2 align-items-center">
+                <div class="mt-auto pt-3 d-flex flex-wrap gap-2 align-items-center" style="position: relative; z-index: 2;">
                   <a href="https://emenu.hosto.app" target="_blank" rel="noopener" class="btn-saas-purple">
                     <span>Visit emenu.hosto.app</span> <i class="bi bi-box-arrow-up-right"></i>
                   </a>
