@@ -215,10 +215,10 @@
   if (serviceDetailsPage) {
     const serviceContent = {
       'custom-software': {
-        title: 'Custom Software Development in Wayanad, Kerala',
+        title: 'Custom Software Development',
         image: 'assets/img/services.jpg',
         description: `
-          <p>Custom software development is our primary expertise. Headquartered in Wayanad, Kerala, TeqMates builds bespoke digital solutions from the ground up to solve complex operational challenges, driving measurable business growth.</p>
+          <p>Custom software development is our primary expertise. TeqMates builds bespoke digital solutions from the ground up to solve complex operational challenges, driving measurable business growth across South India and globally.</p>
           <ul>
             <li><i class="bi bi-check-circle"></i> <strong>Enterprise Web Platforms:</strong> Scalable, secure web platforms and marketplaces like Kozmocart.</li>
             <li><i class="bi bi-check-circle"></i> <strong>SaaS Product Engineering:</strong> Multi-tenant SaaS architectures like Hosto PMS and eMenu QR.</li>
