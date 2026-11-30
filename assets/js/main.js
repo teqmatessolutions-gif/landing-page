@@ -410,4 +410,315 @@
     });
   }
 
+  /**
+   * Interactive AI Solution Advisor Engine
+   */
+  function initAiAdvisor() {
+    const industryContainer = document.getElementById('advisorIndustryOptions');
+    const screenContainer = document.getElementById('advisorScreenOptions');
+    const featureContainer = document.getElementById('advisorFeatureOptions');
+    
+    if (!industryContainer || !screenContainer || !featureContainer) return;
+
+    let selectedIndustry = 'hospitality';
+    let selectedScreens = new Set(['small', 'medium', 'big']);
+    let selectedFeatures = new Set(['ai', 'cloud', 'payments']);
+
+    const industryMap = {
+      hospitality: {
+        name: 'Hospitality & Resorts',
+        foundation: 'Accelerated by Hosto Cloud PMS Engine',
+        baseWeeks: 3,
+        stack: ['Flutter (iOS/Android)', 'Next.js 14', 'Node.js/Go', 'PostgreSQL', 'AWS Multi-AZ', 'WhatsApp Cloud API']
+      },
+      dining: {
+        name: 'Restaurant & eMenu',
+        foundation: 'Accelerated by eMenu QR Ordering Core',
+        baseWeeks: 2,
+        stack: ['PWA Web Core', 'Realtime WebSockets', 'Thermal Print Driver', 'Node.js', 'MongoDB', 'Cloudflare CDN']
+      },
+      ecommerce: {
+        name: 'E-Commerce & Retail',
+        foundation: 'Engineered with Kozmocart & Pommastore Core',
+        baseWeeks: 3,
+        stack: ['Flutter (iOS/Android)', 'React 19 / Next.js', 'Redis Cache', 'PostgreSQL', 'Razorpay/Stripe', 'Elasticsearch']
+      },
+      pos: {
+        name: 'POS & Desktop Billing',
+        foundation: 'TeqMates Offline-First POS Engine',
+        baseWeeks: 3,
+        stack: ['Electron / Tauri Desktop', 'SQLite (Offline)', 'PostgreSQL Cloud Sync', 'ESC/POS Driver', 'GST E-Invoice API']
+      },
+      saas: {
+        name: 'SaaS & Cloud Platform',
+        foundation: 'TeqMates Multi-Tenant SaaS Architecture',
+        baseWeeks: 4,
+        stack: ['React / Next.js', 'Node.js / Go', 'PostgreSQL Multi-Tenant', 'Redis', 'Docker / Kubernetes', 'Stripe Billing']
+      },
+      custom: {
+        name: 'Custom Enterprise Software',
+        foundation: 'Custom Microservices Enterprise Suite',
+        baseWeeks: 4,
+        stack: ['Multi-Screen Fluid UI', 'Go / Python Backend', 'Kafka Event Stream', 'PostgreSQL', 'AWS / Azure Cloud']
+      }
+    };
+
+    function updateAdvisor() {
+      const ind = industryMap[selectedIndustry] || industryMap.hospitality;
+
+      // Screen label compilation
+      const screenNames = [];
+      if (selectedScreens.has('small')) screenNames.push('Small Screen (Mobile/POS)');
+      if (selectedScreens.has('medium')) screenNames.push('Medium Screen (Tablets)');
+      if (selectedScreens.has('big')) screenNames.push('Big Screen (PC/Mac)');
+      if (selectedScreens.has('ultra')) screenNames.push('Ultra Screen (TV/Signage)');
+      const screenText = screenNames.join(' + ') || 'Small Screen (Mobile)';
+
+      // Timeline estimation
+      let totalWeeks = ind.baseWeeks + (selectedScreens.size > 2 ? 1 : 0) + (selectedFeatures.size > 3 ? 1 : 0);
+      let mvpWeeks = Math.max(2, totalWeeks - 2);
+      const timelineText = `${totalWeeks} – ${totalWeeks + 2} Weeks (MVP in ${mvpWeeks} Weeks)`;
+
+      // Stack badges
+      let fullStack = [...ind.stack];
+      if (selectedFeatures.has('ai') && !fullStack.includes('AI / Neural Bot')) {
+        fullStack.push('AI / Neural Bot');
+      }
+      if (selectedScreens.has('ultra') && !fullStack.includes('4K Signage Renderer')) {
+        fullStack.push('4K Signage Renderer');
+      }
+
+      // Render stack badges
+      const stackContainer = document.getElementById('advisorStackOutput');
+      if (stackContainer) {
+        stackContainer.innerHTML = fullStack.map(tech => 
+          `<span class="advisor-stack-badge"><i class="bi bi-check2"></i> ${tech}</span>`
+        ).join('');
+      }
+
+      // Render screen output
+      const screenOutput = document.getElementById('advisorScreenOutput');
+      if (screenOutput) {
+        screenOutput.textContent = screenText;
+      }
+
+      // Render foundation
+      const baseOutput = document.getElementById('advisorBaseOutput');
+      if (baseOutput) {
+        baseOutput.textContent = ind.foundation;
+      }
+
+      // Render timeline
+      const timelineOutput = document.getElementById('advisorTimelineOutput');
+      if (timelineOutput) {
+        timelineOutput.textContent = timelineText;
+      }
+
+      // Calculate match score
+      const matchScore = document.getElementById('advisorMatchScore');
+      if (matchScore) {
+        const score = 95 + Math.min(4, selectedFeatures.size);
+        matchScore.textContent = `${score}% Ready Match`;
+      }
+
+      // Update WhatsApp link
+      const whatsappBtn = document.getElementById('advisorWhatsappBtn');
+      if (whatsappBtn) {
+        const featureNames = Array.from(selectedFeatures).join(', ');
+        const message = `Hi TeqMates! I used your AI Advisor on teqmates.in:\n\n• Industry: ${ind.name}\n• Target Screens: ${screenText}\n• Key Capabilities: ${featureNames}\n• Estimated Timeline: ${timelineText}\n\nCould you share a detailed architectural scope and commercial quote for this?`;
+        whatsappBtn.href = `https://wa.me/919605620416?text=${encodeURIComponent(message)}`;
+      }
+    }
+
+    // Bind Industry chips
+    industryContainer.querySelectorAll('.advisor-chip').forEach(btn => {
+      btn.addEventListener('click', function() {
+        industryContainer.querySelectorAll('.advisor-chip').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        selectedIndustry = this.getAttribute('data-industry');
+        updateAdvisor();
+      });
+    });
+
+    // Bind Screen chips (Multi-select, keep at least 1)
+    screenContainer.querySelectorAll('.advisor-chip-multi').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const screen = this.getAttribute('data-screen');
+        if (selectedScreens.has(screen)) {
+          if (selectedScreens.size > 1) {
+            selectedScreens.delete(screen);
+            this.classList.remove('active');
+          }
+        } else {
+          selectedScreens.add(screen);
+          this.classList.add('active');
+        }
+        updateAdvisor();
+      });
+    });
+
+    // Bind Feature chips
+    featureContainer.querySelectorAll('.advisor-chip-multi').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const feat = this.getAttribute('data-feature');
+        if (selectedFeatures.has(feat)) {
+          selectedFeatures.delete(feat);
+          this.classList.remove('active');
+        } else {
+          selectedFeatures.add(feat);
+          this.classList.add('active');
+        }
+        updateAdvisor();
+      });
+    });
+
+    // Initial render
+    updateAdvisor();
+  }
+
+  /**
+   * Floating TeqMates AI Assistant Widget Engine
+   */
+  function initAiAssistant() {
+    const aiBtn = document.getElementById('teqmatesAiBtn');
+    const aiWindow = document.getElementById('teqmatesAiWindow');
+    const aiClose = document.getElementById('teqmatesAiClose');
+    const aiForm = document.getElementById('teqmatesAiForm');
+    const aiInput = document.getElementById('teqmatesAiInput');
+    const aiMessages = document.getElementById('teqmatesAiMessages');
+    const aiChipsContainer = document.getElementById('teqmatesAiChips');
+
+    if (!aiBtn || !aiWindow || !aiClose) return;
+
+    // Toggle window
+    aiBtn.addEventListener('click', () => {
+      const isHidden = aiWindow.style.display === 'none' || !aiWindow.style.display;
+      aiWindow.style.display = isHidden ? 'flex' : 'none';
+      if (isHidden && aiInput) {
+        setTimeout(() => aiInput.focus(), 200);
+      }
+    });
+
+    aiClose.addEventListener('click', () => {
+      aiWindow.style.display = 'none';
+    });
+
+    // Preset Knowledge Base Answers
+    const knowledgeBase = {
+      screens: `📱 <strong>Complete Small Screen to Big Screen Support:</strong><br><br>
+        • <strong>Small Screens (320px–480px):</strong> Native iOS & Android apps (Swift / Kotlin / Flutter) and responsive mobile web.<br>
+        • <strong>Medium Screens (768px–1024px):</strong> iPads, tablets, and countertop point-of-sale stations.<br>
+        • <strong>Big Screens (1080p–1440p):</strong> High-performance Windows & macOS desktop software, web portals, and workstations.<br>
+        • <strong>Ultra Screens (4K+):</strong> TV displays, digital signage, and kitchen display systems.<br><br>
+        All synchronized through our real-time cloud backend.`,
+      
+      hosto: `🏨 <strong>Hosto PMS (hostoapp.com):</strong><br><br>
+        Our all-in-one cloud property management software for luxury resorts, boutique hotels, and homestays:<br>
+        • Real-time room inventory & direct booking engine<br>
+        • Express check-in with digital ID capture<br>
+        • Automated housekeeping & staff task delegation<br>
+        • Restaurant POS integration & automated WhatsApp alerts<br>
+        • Multi-branch management & full GST compliance.`,
+
+      emenu: `🍽️ <strong>eMenu by Hosto (emenu.hosto.app):</strong><br><br>
+        Smart contactless digital QR menu & ordering platform for restaurants and dining:<br>
+        • Instant camera scan — zero app download required<br>
+        • Real-time price updates & instant 86 (out-of-stock) toggles<br>
+        • Multi-language, dietary filters & high-res food photos<br>
+        • Syncs directly with kitchen order printers & Hosto POS.`,
+
+      pos: `💻 <strong>Desktop & POS Billing Applications:</strong><br><br>
+        We build robust desktop software for Windows and macOS:<br>
+        • <strong>Offline-First:</strong> Works smoothly during internet outages<br>
+        • <strong>Hardware Integration:</strong> Direct thermal printers (ESC/POS), barcode scanners & cash drawers<br>
+        • <strong>Fast Multi-Counter Billing:</strong> Sub-second transaction checkout<br>
+        • <strong>GST E-Invoicing:</strong> Instant compliance and accounting reports.`,
+
+      timeline: `⏱️ <strong>Development Timeline & Estimates:</strong><br><br>
+        • <strong>Rapid MVP / Launch:</strong> 2 to 3 weeks<br>
+        • <strong>Full Multi-Screen Suite:</strong> 4 to 6 weeks<br>
+        • <strong>Custom Enterprise Cloud:</strong> 6 to 8 weeks<br><br>
+        We work in agile milestones with weekly live staging demonstrations.`,
+
+      whatsapp: `💬 <strong>Direct Connect with our Tech Architects:</strong><br><br>
+        You can speak directly with our senior technology team via WhatsApp or phone:<br><br>
+        <a href="https://wa.me/919605620416?text=Hi%20TeqMates!%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" class="btn btn-sm btn-success d-inline-flex align-items-center gap-1" style="border-radius: 20px; padding: 6px 14px; font-weight: 700;">
+          <i class="bi bi-whatsapp"></i> Chat on WhatsApp (+91 96056 20416)
+        </a>`
+    };
+
+    function appendMessage(sender, htmlContent) {
+      const msgDiv = document.createElement('div');
+      msgDiv.className = `ai-msg ai-msg-${sender}`;
+      msgDiv.innerHTML = htmlContent;
+      aiMessages.appendChild(msgDiv);
+      aiMessages.scrollTop = aiMessages.scrollHeight;
+    }
+
+    function handleBotQuery(queryKey, userLabel) {
+      if (userLabel) {
+        appendMessage('user', userLabel);
+      }
+      
+      const answer = knowledgeBase[queryKey] || `Thanks for your inquiry! Our team specializes in complete custom software and multi-screen business solutions. <br><br><a href="https://wa.me/919605620416?text=Hi%20TeqMates!%20I%20have%20a%20question%20about%20software%20solutions." target="_blank" class="btn btn-sm btn-success mt-1" style="border-radius: 20px;"><i class="bi bi-whatsapp me-1"></i> Speak with Tech Lead</a>`;
+
+      setTimeout(() => {
+        appendMessage('bot', answer);
+      }, 300);
+    }
+
+    // Chip click listeners
+    if (aiChipsContainer) {
+      aiChipsContainer.querySelectorAll('.ai-chip').forEach(chip => {
+        chip.addEventListener('click', function() {
+          const query = this.getAttribute('data-query');
+          const text = this.textContent.trim();
+          handleBotQuery(query, text);
+        });
+      });
+    }
+
+    // Custom text input
+    if (aiForm && aiInput) {
+      aiForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const text = aiInput.value.trim();
+        if (!text) return;
+
+        appendMessage('user', text);
+        aiInput.value = '';
+
+        const lower = text.toLowerCase();
+        let matchedKey = null;
+
+        if (lower.includes('screen') || lower.includes('mobile') || lower.includes('device') || lower.includes('responsive')) {
+          matchedKey = 'screens';
+        } else if (lower.includes('hosto') || lower.includes('hotel') || lower.includes('resort') || lower.includes('pms')) {
+          matchedKey = 'hosto';
+        } else if (lower.includes('menu') || lower.includes('restaurant') || lower.includes('food') || lower.includes('cafe')) {
+          matchedKey = 'emenu';
+        } else if (lower.includes('pos') || lower.includes('billing') || lower.includes('desktop') || lower.includes('windows') || lower.includes('mac')) {
+          matchedKey = 'pos';
+        } else if (lower.includes('price') || lower.includes('cost') || lower.includes('time') || lower.includes('how long') || lower.includes('estimate')) {
+          matchedKey = 'timeline';
+        } else if (lower.includes('contact') || lower.includes('whatsapp') || lower.includes('call') || lower.includes('phone') || lower.includes('talk')) {
+          matchedKey = 'whatsapp';
+        }
+
+        setTimeout(() => {
+          if (matchedKey) {
+            appendMessage('bot', knowledgeBase[matchedKey]);
+          } else {
+            appendMessage('bot', `Thank you for your message! We deliver complete software & business solutions customized for your exact requirements. Would you like to discuss the architecture or get a direct quote?<br><br><a href="https://wa.me/919605620416?text=${encodeURIComponent('Hi TeqMates! I asked your AI Assistant: "' + text + '" - can we discuss this?')}" target="_blank" class="btn btn-sm btn-success d-inline-flex align-items-center gap-1 mt-1" style="border-radius: 20px; padding: 6px 14px;"><i class="bi bi-whatsapp"></i> Chat on WhatsApp</a>`);
+          }
+        }, 400);
+      });
+    }
+  }
+
+  window.addEventListener('load', () => {
+    initAiAdvisor();
+    initAiAssistant();
+  });
+
 })();
