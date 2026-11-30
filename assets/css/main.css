@@ -3091,3 +3091,142 @@ section,
   color: color-mix(in srgb, var(--default-color), transparent 60%);
   font-size: 14px;
 }
+
+/*--------------------------------------------------------------
+# 100% Mobile Responsive & Brand Enhancements
+--------------------------------------------------------------*/
+html, body {
+  overflow-x: hidden !important;
+  max-width: 100vw;
+}
+
+.teqmates-brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 0.85;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+.teqmates-brand .brand-top {
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+}
+.teqmates-brand .brand-accent {
+  color: #00d084;
+  font-size: 36px;
+  font-weight: 900;
+  margin-left: -1px;
+  margin-right: 1px;
+  display: inline-block;
+  transform: scaleY(1.1);
+}
+.teqmates-brand .brand-bottom {
+  font-size: 32px;
+  letter-spacing: 1px;
+}
+.teqmates-brand .brand-tagline {
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 3.5px;
+  margin-top: 4px;
+  color: #333;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 0.85;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+.footer-brand .brand-top {
+  font-size: 38px;
+  display: flex;
+  align-items: center;
+}
+.footer-brand .brand-accent {
+  color: #00d084;
+  font-size: 42px;
+  font-weight: 900;
+  margin-left: -1px;
+  margin-right: 1px;
+  display: inline-block;
+  transform: scaleY(1.1);
+}
+.footer-brand .brand-bottom {
+  font-size: 38px;
+  letter-spacing: 1px;
+}
+.footer-brand .brand-tagline {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  margin-top: 5px;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .teqmates-brand .brand-top {
+    font-size: 24px;
+  }
+  .teqmates-brand .brand-accent {
+    font-size: 27px;
+  }
+  .teqmates-brand .brand-bottom {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+  }
+  .teqmates-brand .brand-tagline {
+    font-size: 6.8px;
+    letter-spacing: 2px;
+    margin-top: 2px;
+  }
+  .header .btn-getstarted {
+    padding: 7px 16px !important;
+    font-size: 0.85rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .teqmates-brand .brand-top {
+    font-size: 20px;
+  }
+  .teqmates-brand .brand-accent {
+    font-size: 23px;
+  }
+  .teqmates-brand .brand-bottom {
+    font-size: 20px;
+    letter-spacing: 0.5px;
+  }
+  .teqmates-brand .brand-tagline {
+    font-size: 6px;
+    letter-spacing: 1.6px;
+    margin-top: 2px;
+  }
+  .footer-brand .brand-top {
+    font-size: 28px;
+  }
+  .footer-brand .brand-accent {
+    font-size: 31px;
+  }
+  .footer-brand .brand-bottom {
+    font-size: 28px;
+    letter-spacing: 0.5px;
+  }
+  .footer-brand .brand-tagline {
+    font-size: 8px;
+    letter-spacing: 2.5px;
+    margin-top: 3px;
+  }
+  .header .btn-getstarted {
+    padding: 6px 12px !important;
+    font-size: 0.78rem !important;
+  }
+}

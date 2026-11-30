@@ -359,6 +359,164 @@
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
   <style>
+    /* Mobile-first Base & Horizontal Overflow Prevention */
+    html, body {
+      overflow-x: hidden !important;
+      max-width: 100vw;
+    }
+
+    /* TeqMates Brand Logo Responsiveness */
+    .teqmates-brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 0.85;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 800;
+      color: #000000;
+      text-transform: uppercase;
+      letter-spacing: -0.5px;
+    }
+    .teqmates-brand .brand-top {
+      font-size: 32px;
+      display: flex;
+      align-items: center;
+    }
+    .teqmates-brand .brand-accent {
+      color: #00d084;
+      font-size: 36px;
+      font-weight: 900;
+      margin-left: -1px;
+      margin-right: 1px;
+      display: inline-block;
+      transform: scaleY(1.1);
+    }
+    .teqmates-brand .brand-bottom {
+      font-size: 32px;
+      letter-spacing: 1px;
+    }
+    .teqmates-brand .brand-tagline {
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 3.5px;
+      margin-top: 4px;
+      color: #333;
+    }
+
+    @media (max-width: 768px) {
+      .teqmates-brand .brand-top {
+        font-size: 24px;
+      }
+      .teqmates-brand .brand-accent {
+        font-size: 27px;
+      }
+      .teqmates-brand .brand-bottom {
+        font-size: 24px;
+        letter-spacing: 0.5px;
+      }
+      .teqmates-brand .brand-tagline {
+        font-size: 6.8px;
+        letter-spacing: 2px;
+        margin-top: 2px;
+      }
+      .header .btn-getstarted {
+        padding: 7px 16px !important;
+        font-size: 0.85rem !important;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .teqmates-brand .brand-top {
+        font-size: 20px;
+      }
+      .teqmates-brand .brand-accent {
+        font-size: 23px;
+      }
+      .teqmates-brand .brand-bottom {
+        font-size: 20px;
+        letter-spacing: 0.5px;
+      }
+      .teqmates-brand .brand-tagline {
+        font-size: 6px;
+        letter-spacing: 1.6px;
+        margin-top: 2px;
+      }
+      .header .btn-getstarted {
+        padding: 6px 12px !important;
+        font-size: 0.78rem !important;
+      }
+    }
+
+    /* Hero Responsive Typography & Layout */
+    .hero-title {
+      font-size: clamp(1.85rem, 5.5vw, 3.2rem) !important;
+      line-height: 1.25 !important;
+      font-weight: 800 !important;
+      color: var(--heading-color) !important;
+      margin-bottom: 1.2rem !important;
+      letter-spacing: -0.5px !important;
+      word-break: break-word;
+    }
+    .hero-subtitle {
+      font-size: clamp(0.98rem, 2.5vw, 1.15rem) !important;
+      line-height: 1.75 !important;
+      color: #444444 !important;
+      margin-bottom: 2rem !important;
+      font-weight: 400 !important;
+    }
+
+    @media (max-width: 991px) {
+      .hero {
+        padding-top: 95px !important;
+        text-align: center;
+      }
+      .hero .hero-img {
+        margin-bottom: 15px;
+      }
+      .hero .hero-img img {
+        max-height: 260px;
+        margin: 0 auto;
+      }
+      .hero-content {
+        padding-top: 15px !important;
+        padding-bottom: 25px !important;
+      }
+      .hero-buttons {
+        justify-content: center !important;
+      }
+      .hero-trust-bar {
+        text-align: center;
+      }
+      .hero-trust-bar .d-flex {
+        justify-content: center !important;
+      }
+    }
+
+    @media (max-width: 575px) {
+      .hero {
+        padding-top: 85px !important;
+      }
+      .hero-buttons {
+        flex-direction: column !important;
+        width: 100%;
+        gap: 12px !important;
+      }
+      .hero-buttons a {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+        padding: 12px 20px !important;
+      }
+      .hero-trust-bar {
+        margin-top: 25px;
+        padding-top: 16px;
+      }
+      .trust-pill {
+        font-size: 0.76rem !important;
+        padding: 5px 10px !important;
+      }
+    }
+
+    /* SaaS Cards Responsive Styles */
     .service-item:hover .portfolio-img img {
       transform: scale(1.06);
     }
@@ -384,6 +542,80 @@
     .saas-card:hover .portfolio-img img {
       transform: scale(1.05);
     }
+    .saas-card .portfolio-img {
+      height: 270px;
+      overflow: hidden;
+      position: relative;
+    }
+    .saas-card-body {
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    @media (max-width: 768px) {
+      .saas-card .portfolio-img {
+        height: 200px !important;
+      }
+      .saas-card-body {
+        padding: 22px 18px !important;
+      }
+      .saas-card h3 {
+        font-size: 1.3rem !important;
+      }
+      .saas-card p {
+        font-size: 0.92rem !important;
+      }
+      .saas-card .btn-saas-primary,
+      .saas-card .btn-saas-purple,
+      .saas-card .btn-saas-outline {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+        padding: 10px 18px !important;
+        font-size: 0.9rem !important;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .saas-card .portfolio-img {
+        height: 175px !important;
+      }
+      .saas-card-body {
+        padding: 18px 14px !important;
+      }
+    }
+
+    /* Client Success Stories Responsive */
+    #portfolio .portfolio-img {
+      height: 220px;
+      overflow: hidden;
+      position: relative;
+    }
+    #portfolio .client-card-body {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    @media (max-width: 768px) {
+      #portfolio .portfolio-img {
+        height: 180px !important;
+      }
+      #portfolio .client-card-body {
+        padding: 20px 18px !important;
+      }
+      #portfolio h3 {
+        font-size: 1.25rem !important;
+      }
+      #portfolio p {
+        font-size: 0.88rem !important;
+      }
+    }
+
+    /* Badges & Action Buttons */
     .saas-badge {
       display: inline-flex;
       align-items: center;
@@ -494,6 +726,183 @@
       color: #012970;
       transform: translateY(-1px);
     }
+
+    /* FAQ Mobile Responsiveness */
+    .faq .faq-item {
+      position: relative;
+      padding: 20px;
+      margin-bottom: 15px;
+      border-radius: 12px;
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      transition: all 0.3s ease;
+    }
+    .faq .faq-item h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.5;
+      padding-right: 35px;
+      margin-bottom: 0;
+      cursor: pointer;
+    }
+    .faq .faq-item .faq-toggle {
+      position: absolute;
+      top: 20px;
+      right: 18px;
+      font-size: 1.1rem;
+      transition: transform 0.3s ease;
+    }
+
+    @media (max-width: 575px) {
+      .faq .faq-item {
+        padding: 16px 14px;
+      }
+      .faq .faq-item h3 {
+        font-size: 0.95rem;
+        padding-right: 28px;
+      }
+      .faq .faq-item .faq-toggle {
+        top: 16px;
+        right: 14px;
+      }
+      .faq .faq-content p {
+        font-size: 0.9rem;
+      }
+    }
+
+    /* Floating WhatsApp & Scroll-to-Top Optimization */
+    .whatsapp-chat {
+      position: fixed;
+      visibility: visible;
+      opacity: 1;
+      right: 16px;
+      bottom: 74px;
+      z-index: 9999;
+      background-color: #25D366;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      box-shadow: 0 4px 14px rgba(37, 211, 102, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+    }
+    .whatsapp-chat i {
+      font-size: 26px;
+      color: #ffffff;
+      line-height: 0;
+    }
+    .whatsapp-chat:hover {
+      transform: scale(1.08);
+      color: #ffffff;
+    }
+
+    .scroll-top {
+      position: fixed;
+      visibility: hidden;
+      opacity: 0;
+      right: 16px;
+      bottom: 18px;
+      z-index: 9998;
+      background-color: #012970;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      box-shadow: 0 4px 12px rgba(1, 41, 112, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+    }
+    .scroll-top i {
+      font-size: 26px;
+      color: #ffffff;
+      line-height: 0;
+    }
+    .scroll-top.active {
+      visibility: visible;
+      opacity: 1;
+    }
+    .scroll-top:hover {
+      background-color: #00d084;
+      transform: scale(1.08);
+      color: #ffffff;
+    }
+
+    @media (max-width: 575px) {
+      .whatsapp-chat {
+        right: 12px;
+        bottom: 68px;
+        width: 42px;
+        height: 42px;
+      }
+      .whatsapp-chat i {
+        font-size: 23px;
+      }
+      .scroll-top {
+        right: 12px;
+        bottom: 16px;
+        width: 42px;
+        height: 42px;
+      }
+      .scroll-top i {
+        font-size: 23px;
+      }
+    }
+    /* Footer Brand Responsiveness */
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 0.85;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 800;
+      color: #000000;
+      text-transform: uppercase;
+      letter-spacing: -0.5px;
+    }
+    .footer-brand .brand-top {
+      font-size: 38px;
+      display: flex;
+      align-items: center;
+    }
+    .footer-brand .brand-accent {
+      color: #00d084;
+      font-size: 42px;
+      font-weight: 900;
+      margin-left: -1px;
+      margin-right: 1px;
+      display: inline-block;
+      transform: scaleY(1.1);
+    }
+    .footer-brand .brand-bottom {
+      font-size: 38px;
+      letter-spacing: 1px;
+    }
+    .footer-brand .brand-tagline {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 4px;
+      margin-top: 5px;
+      color: #333;
+    }
+    @media (max-width: 575px) {
+      .footer-brand .brand-top {
+        font-size: 28px;
+      }
+      .footer-brand .brand-accent {
+        font-size: 31px;
+      }
+      .footer-brand .brand-bottom {
+        font-size: 28px;
+        letter-spacing: 0.5px;
+      }
+      .footer-brand .brand-tagline {
+        font-size: 8px;
+        letter-spacing: 2.5px;
+        margin-top: 3px;
+      }
+    }
   </style>
 
   <!-- =======================================================
@@ -524,12 +933,12 @@
     <div class="container-fluid container-xl position-relative d-flex align-items-center">
 
       <a href="index.html" class="logo d-flex align-items-center me-auto">
-        <div class="teqmates-brand" style="display: flex; flex-direction: column; line-height: 0.85; font-family: 'Nunito', sans-serif; font-weight: 800; color: #000000; text-transform: uppercase; letter-spacing: -0.5px;">
-          <div style="font-size: 36px; display: flex; align-items: center;">
-            T<span style="color: #00d084; font-size: 40px; font-weight: 900; margin-left: -1px; margin-right: 1px; display: inline-block; transform: scaleY(1.1);">E</span>Q
+        <div class="teqmates-brand">
+          <div class="brand-top">
+            T<span class="brand-accent">E</span>Q
           </div>
-          <div style="font-size: 36px; letter-spacing: 1px;">MATES</div>
-          <div style="font-size: 10.5px; font-weight: 600; letter-spacing: 3.8px; margin-top: 5px; color: #333;">CODE YOUR VIBE</div>
+          <div class="brand-bottom">MATES</div>
+          <div class="brand-tagline">CODE YOUR VIBE</div>
         </div>
       </a>
 
@@ -560,15 +969,15 @@
 
       <div class="container">
         <div class="row gy-4">
-          <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center" style="padding-top: 40px; padding-bottom: 40px; position: relative; overflow: visible; z-index: 1;">
+          <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center hero-content" style="position: relative; overflow: visible; z-index: 1;">
             <div class="d-inline-flex align-items-center gap-2 mb-3" data-aos="fade-up">
               <span class="badge" style="background: rgba(0, 208, 132, 0.15); color: #00aa6c; font-size: 0.85rem; font-weight: 700; padding: 6px 14px; border-radius: 50px;">🚀 Complete Business Solutions</span>
             </div>
-            <h1 data-aos="fade-up" style="font-size: 3.2rem; line-height: 1.25; font-weight: 800; color: var(--heading-color); margin-bottom: 1.2rem; letter-spacing: -0.5px;">“Complete Business Solutions Powered by Technology”</h1>
-            <p data-aos="fade-up" data-aos-delay="100" style="font-size: 1.15rem; line-height: 1.8; color: #444444; margin-bottom: 2rem; font-weight: 400;">Your dedicated technology partner for <strong>Mobile App Development (iOS &amp; Android)</strong>, <strong>Desktop Applications (Windows &amp; macOS)</strong>, and <strong>Cloud-Based Solutions</strong>. Creators of <strong>Hosto</strong> (Hospitality PMS SaaS) &amp; <strong>eMenu</strong> (Digital QR Menu), and architects of high-scale platforms including <strong>Kozmocart</strong> and <strong>Pommastore</strong>.</p>
-            <div class="d-flex flex-column flex-sm-row gap-3 align-items-stretch align-items-sm-center" data-aos="fade-up" data-aos-delay="200" style="position: relative; overflow: visible;">
-              <a href="#getStartedModal" class="btn-get-started" data-bs-toggle="modal" style="padding: 14px 32px; font-size: 1.05rem; font-weight: 600; text-align: center;">Get Started <i class="bi bi-arrow-right"></i></a>
-              <a href="#products" class="btn-saas-outline" style="padding: 13px 26px; font-size: 1.02rem; font-weight: 600; text-align: center; justify-content: center;">Explore SaaS Products <i class="bi bi-clouds"></i></a>
+            <h1 class="hero-title" data-aos="fade-up">“Complete Business Solutions Powered by Technology”</h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">Your dedicated technology partner for <strong>Mobile App Development (iOS &amp; Android)</strong>, <strong>Desktop Applications (Windows &amp; macOS)</strong>, and <strong>Cloud-Based Solutions</strong>. Creators of <strong>Hosto</strong> (Hospitality PMS SaaS) &amp; <strong>eMenu</strong> (Digital QR Menu), and architects of high-scale platforms including <strong>Kozmocart</strong> and <strong>Pommastore</strong>.</p>
+            <div class="d-flex flex-column flex-sm-row gap-3 align-items-stretch align-items-sm-center hero-buttons" data-aos="fade-up" data-aos-delay="200" style="position: relative; overflow: visible;">
+              <a href="#getStartedModal" class="btn-get-started" data-bs-toggle="modal">Get Started <i class="bi bi-arrow-right"></i></a>
+              <a href="#products" class="btn-saas-outline">Explore SaaS Products <i class="bi bi-clouds"></i></a>
             </div>
 
             <!-- Trust Bar / Quick Showcase -->
@@ -888,7 +1297,7 @@
                   <img src="assets/img/portfolio/hosto.svg" class="img-fluid" alt="Hosto Cloud Hospitality and Resort Management App" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
                 </div>
               </a>
-              <div style="padding: 32px; display: flex; flex-direction: column; flex-grow: 1;">
+              <div class="saas-card-body">
                 <div class="d-flex align-items-center gap-2 mb-3">
                   <span class="saas-badge badge-saas"><i class="bi bi-clouds-fill me-1"></i> SaaS Platform</span>
                   <span class="saas-badge" style="background: #e0f2fe; color: #0284c7;"><i class="bi bi-building me-1"></i> Hospitality Tech</span>
@@ -909,7 +1318,7 @@
                   </ul>
                 </div>
 
-                <div class="mt-auto pt-3 d-flex flex-wrap gap-2 align-items-center" style="position: relative; z-index: 2;">
+                <div class="mt-auto pt-3 d-flex flex-wrap gap-2 align-items-center saas-actions" style="position: relative; z-index: 2;">
                   <a href="https://hostoapp.com" target="_blank" rel="noopener" class="btn-saas-primary">
                     <span>Visit hostoapp.com</span> <i class="bi bi-box-arrow-up-right"></i>
                   </a>
@@ -929,7 +1338,7 @@
                   <img src="assets/img/portfolio/emenu.svg" class="img-fluid" alt="eMenu Smart Contactless Digital QR Menu App" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
                 </div>
               </a>
-              <div style="padding: 32px; display: flex; flex-direction: column; flex-grow: 1;">
+              <div class="saas-card-body">
                 <div class="d-flex align-items-center gap-2 mb-3">
                   <span class="saas-badge badge-menu"><i class="bi bi-qr-code me-1"></i> QR Digital Menu</span>
                   <span class="saas-badge" style="background: #fef3c7; color: #b45309;"><i class="bi bi-cup-hot me-1"></i> F&amp;B SaaS</span>
@@ -950,7 +1359,7 @@
                   </ul>
                 </div>
 
-                <div class="mt-auto pt-3 d-flex flex-wrap gap-2 align-items-center" style="position: relative; z-index: 2;">
+                <div class="mt-auto pt-3 d-flex flex-wrap gap-2 align-items-center saas-actions" style="position: relative; z-index: 2;">
                   <a href="https://emenu.hosto.app" target="_blank" rel="noopener" class="btn-saas-purple">
                     <span>Visit emenu.hosto.app</span> <i class="bi bi-box-arrow-up-right"></i>
                   </a>
@@ -1086,7 +1495,7 @@
               <div class="portfolio-img" style="height: 220px; overflow: hidden; position: relative; background: #0c192c;">
                 <img src="assets/img/portfolio/kozmocart.svg" class="img-fluid" alt="Kozmocart E-Commerce Platform Preview" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
               </div>
-              <div style="padding: 28px; display: flex; flex-direction: column; flex-grow: 1;">
+              <div class="client-card-body">
                 <div class="d-flex align-items-center gap-2 mb-2">
                   <span class="saas-badge badge-client"><i class="bi bi-cart3 me-1"></i> E-Commerce</span>
                   <span class="saas-badge" style="background: #f0fdf4; color: #16a34a;">Web Platform</span>
@@ -1110,7 +1519,7 @@
               <div class="portfolio-img" style="height: 220px; overflow: hidden; position: relative; background: #111827;">
                 <img src="assets/img/portfolio/pommastore.svg" class="img-fluid" alt="Pommastore Web and Mobile App Preview" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
               </div>
-              <div style="padding: 28px; display: flex; flex-direction: column; flex-grow: 1;">
+              <div class="client-card-body">
                 <div class="d-flex align-items-center gap-2 mb-2">
                   <span class="saas-badge badge-mobile"><i class="bi bi-phone me-1"></i> Mobile App &amp; Web</span>
                   <span class="saas-badge" style="background: #e0f2fe; color: #0284c7;">iOS &amp; Android</span>
@@ -1134,7 +1543,7 @@
               <div class="portfolio-img" style="height: 220px; overflow: hidden; position: relative;">
                 <img src="assets/img/portfolio/pommaholidays.png" class="img-fluid" alt="Pommaholidays Travel Platform Preview" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
               </div>
-              <div style="padding: 28px; display: flex; flex-direction: column; flex-grow: 1;">
+              <div class="client-card-body">
                 <div class="d-flex align-items-center gap-2 mb-2">
                   <span class="saas-badge" style="background: #e7f1fd; color: #0d6efd;"><i class="bi bi-airplane me-1"></i> Travel &amp; Tours</span>
                 </div>
@@ -1157,7 +1566,7 @@
               <div class="portfolio-img" style="height: 220px; overflow: hidden; position: relative;">
                 <img src="assets/img/portfolio/zeebull.png" class="img-fluid" alt="Zeebull Hospitality ERP Preview" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
               </div>
-              <div style="padding: 28px; display: flex; flex-direction: column; flex-grow: 1;">
+              <div class="client-card-body">
                 <div class="d-flex align-items-center gap-2 mb-2">
                   <span class="saas-badge" style="background: #e8f5e9; color: #2e7d32;"><i class="bi bi-building me-1"></i> Hospitality ERP</span>
                 </div>
@@ -1180,7 +1589,7 @@
               <div class="portfolio-img" style="height: 220px; overflow: hidden; position: relative;">
                 <img src="assets/img/portfolio/liwara.png" class="img-fluid" alt="Liwara Perfumes ERP Preview" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
               </div>
-              <div style="padding: 28px; display: flex; flex-direction: column; flex-grow: 1;">
+              <div class="client-card-body">
                 <div class="d-flex align-items-center gap-2 mb-2">
                   <span class="saas-badge" style="background: #f3e5f5; color: #7b1fa2;"><i class="bi bi-droplet me-1"></i> Luxury ERP &amp; E-Commerce</span>
                 </div>
@@ -1461,12 +1870,12 @@
       <div class="row gy-4">
         <div class="col-lg-4 col-md-6 footer-about">
           <a href="index.html" class="d-flex align-items-center">
-            <div class="teqmates-brand" style="display: flex; flex-direction: column; line-height: 0.85; font-family: 'Nunito', sans-serif; font-weight: 800; color: #000000; text-transform: uppercase; letter-spacing: -0.5px;">
-              <div style="font-size: 44px; display: flex; align-items: center;">
-                T<span style="color: #00d084; font-size: 48px; font-weight: 900; margin-left: -1px; margin-right: 1px; display: inline-block; transform: scaleY(1.1);">E</span>Q
+            <div class="footer-brand">
+              <div class="brand-top">
+                T<span class="brand-accent">E</span>Q
               </div>
-              <div style="font-size: 44px; letter-spacing: 1px;">MATES</div>
-              <div style="font-size: 12.5px; font-weight: 600; letter-spacing: 4.2px; margin-top: 6px; color: #333;">CODE YOUR VIBE</div>
+              <div class="brand-bottom">MATES</div>
+              <div class="brand-tagline">CODE YOUR VIBE</div>
             </div>
           </a>
           <div class="footer-contact pt-3">
