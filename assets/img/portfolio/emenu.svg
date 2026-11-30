@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="emenu-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#180e29"/>
+      <stop offset="100%" stop-color="#2d1547"/>
+    </linearGradient>
+    <linearGradient id="purple-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+    <linearGradient id="orange-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="shadow-menu" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#emenu-bg)"/>
+  
+  <circle cx="100" cy="80" r="140" fill="#8b5cf6" opacity="0.12"/>
+  <circle cx="700" cy="380" r="160" fill="#f97316" opacity="0.1"/>
+
+  <!-- Left: Smartphone Frame -->
+  <g transform="translate(60, 30)" filter="url(#shadow-menu)">
+    <!-- Phone Body -->
+    <rect width="210" height="390" rx="30" fill="#0f172a" stroke="#475569" stroke-width="3"/>
+    <!-- Phone Screen -->
+    <rect x="8" y="8" width="194" height="374" rx="24" fill="#1e1b2e"/>
+    <!-- Speaker / Notch -->
+    <rect x="70" y="14" width="70" height="12" rx="6" fill="#0f172a"/>
+    <circle cx="125" cy="20" r="2.5" fill="#334155"/>
+    
+    <!-- App Header -->
+    <g transform="translate(18, 38)">
+      <text x="0" y="14" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="800">🍽️ eMenu</text>
+      <rect x="130" y="2" width="38" height="16" rx="4" fill="#8b5cf6" opacity="0.3"/>
+      <text x="149" y="14" fill="#c084fc" font-family="sans-serif" font-size="8" font-weight="bold" text-anchor="middle">Table #4</text>
+      
+      <!-- Search bar -->
+      <rect x="0" y="24" width="174" height="22" rx="6" fill="#2d2640"/>
+      <text x="8" y="39" fill="#94a3b8" font-family="sans-serif" font-size="9">🔍 Search delicious food...</text>
+
+      <!-- Category Pills -->
+      <g transform="translate(0, 54)">
+        <rect x="0" y="0" width="46" height="18" rx="9" fill="url(#purple-grad)"/>
+        <text x="23" y="12" fill="#ffffff" font-family="sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle">All</text>
+
+        <rect x="52" y="0" width="56" height="18" rx="9" fill="#2d2640"/>
+        <text x="80" y="12" fill="#cbd5e1" font-family="sans-serif" font-size="8.5" text-anchor="middle">Specials</text>
+
+        <rect x="114" y="0" width="58" height="18" rx="9" fill="#2d2640"/>
+        <text x="143" y="12" fill="#cbd5e1" font-family="sans-serif" font-size="8.5" text-anchor="middle">Drinks</text>
+      </g>
+
+      <!-- Food Item 1 -->
+      <g transform="translate(0, 84)">
+        <rect x="0" y="0" width="174" height="66" rx="8" fill="#2d2640" stroke="#4c3d69" stroke-width="1"/>
+        <rect x="6" y="6" width="54" height="54" rx="6" fill="#f97316" opacity="0.2"/>
+        <text x="33" y="38" font-size="24" text-anchor="middle">🍔</text>
+        <text x="68" y="20" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold">Signature Burger</text>
+        <text x="68" y="34" fill="#94a3b8" font-family="sans-serif" font-size="8">Double patty with melted cheese</text>
+        <text x="68" y="52" fill="#f59e0b" font-family="sans-serif" font-size="10" font-weight="bold">₹280</text>
+        <rect x="136" y="38" width="30" height="20" rx="4" fill="url(#purple-grad)"/>
+        <text x="151" y="52" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">+</text>
+      </g>
+
+      <!-- Food Item 2 -->
+      <g transform="translate(0, 158)">
+        <rect x="0" y="0" width="174" height="66" rx="8" fill="#2d2640" stroke="#4c3d69" stroke-width="1"/>
+        <rect x="6" y="6" width="54" height="54" rx="6" fill="#10b981" opacity="0.2"/>
+        <text x="33" y="38" font-size="24" text-anchor="middle">🍕</text>
+        <text x="68" y="20" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold">Woodfired Pizza</text>
+        <text x="68" y="34" fill="#94a3b8" font-family="sans-serif" font-size="8">Fresh mozzarella &amp; basil</text>
+        <text x="68" y="52" fill="#f59e0b" font-family="sans-serif" font-size="10" font-weight="bold">₹420</text>
+        <rect x="136" y="38" width="30" height="20" rx="4" fill="url(#purple-grad)"/>
+        <text x="151" y="52" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">+</text>
+      </g>
+
+      <!-- Food Item 3 -->
+      <g transform="translate(0, 232)">
+        <rect x="0" y="0" width="174" height="52" rx="8" fill="#2d2640"/>
+        <rect x="6" y="6" width="40" height="40" rx="6" fill="#0284c7" opacity="0.2"/>
+        <text x="26" y="32" font-size="18" text-anchor="middle">🍹</text>
+        <text x="54" y="22" fill="#ffffff" font-family="sans-serif" font-size="9.5" font-weight="bold">Berry Mojito</text>
+        <text x="54" y="38" fill="#f59e0b" font-family="sans-serif" font-size="9.5" font-weight="bold">₹160</text>
+      </g>
+
+      <!-- Floating Bottom Order Bar -->
+      <g transform="translate(0, 294)">
+        <rect x="0" y="0" width="174" height="32" rx="8" fill="url(#purple-grad)"/>
+        <text x="14" y="20" fill="#ffffff" font-family="sans-serif" font-size="9.5" font-weight="bold">View Order (2 Items)</text>
+        <text x="155" y="20" fill="#ffffff" font-family="sans-serif" font-size="9.5" font-weight="bold">→</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right: QR Code & Solution Overview -->
+  <g transform="translate(320, 45)" filter="url(#shadow-menu)">
+    <!-- Container Card -->
+    <rect width="430" height="360" rx="16" fill="#1e1b2e" stroke="#3b3254" stroke-width="1.5"/>
+    
+    <!-- Header Badge -->
+    <rect x="25" y="24" width="150" height="24" rx="6" fill="#8b5cf6" opacity="0.25"/>
+    <text x="35" y="40" fill="#c084fc" font-family="sans-serif" font-size="10.5" font-weight="bold">✨ REVOLUTIONARY F&amp;B SAAS</text>
+
+    <text x="25" y="82" fill="#ffffff" font-family="sans-serif" font-size="22" font-weight="800">eMenu by Hosto</text>
+    <text x="25" y="104" fill="#a78bfa" font-family="sans-serif" font-size="13" font-weight="600">Smart Contactless QR Menu &amp; Ordering System</text>
+    <text x="25" y="128" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">No app download needed. Guests scan table QR code to view live menus, custom deals, and order instantly.</text>
+
+    <!-- QR Code Card Box -->
+    <g transform="translate(25, 146)">
+      <rect width="130" height="140" rx="10" fill="#ffffff"/>
+      <!-- QR Pattern Representation -->
+      <rect x="15" y="15" width="30" height="30" fill="#180e29"/>
+      <rect x="20" y="20" width="20" height="20" fill="#ffffff"/>
+      <rect x="24" y="24" width="12" height="12" fill="#180e29"/>
+
+      <rect x="85" y="15" width="30" height="30" fill="#180e29"/>
+      <rect x="90" y="20" width="20" height="20" fill="#ffffff"/>
+      <rect x="94" y="24" width="12" height="12" fill="#180e29"/>
+
+      <rect x="15" y="85" width="30" height="30" fill="#180e29"/>
+      <rect x="20" y="90" width="20" height="20" fill="#ffffff"/>
+      <rect x="24" y="94" width="12" height="12" fill="#180e29"/>
+
+      <!-- Random QR blocks -->
+      <rect x="52" y="18" width="8" height="8" fill="#180e29"/>
+      <rect x="66" y="24" width="10" height="8" fill="#180e29"/>
+      <rect x="52" y="38" width="12" height="10" fill="#180e29"/>
+      <rect x="70" y="44" width="8" height="12" fill="#180e29"/>
+      <rect x="52" y="60" width="26" height="26" rx="4" fill="url(#purple-grad)"/>
+      <text x="65" y="77" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">eM</text>
+      <rect x="85" y="60" width="14" height="10" fill="#180e29"/>
+      <rect x="105" y="52" width="10" height="18" fill="#180e29"/>
+      <rect x="52" y="95" width="14" height="10" fill="#180e29"/>
+      <rect x="72" y="90" width="10" height="14" fill="#180e29"/>
+      <rect x="88" y="95" width="26" height="14" fill="#180e29"/>
+      
+      <text x="65" y="130" fill="#64748b" font-family="sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle">SCAN TO ORDER</text>
+    </g>
+
+    <!-- Feature Checklist beside QR -->
+    <g transform="translate(170, 150)">
+      <text x="0" y="16" fill="#34d399" font-family="sans-serif" font-size="12">✔ Real-time Price &amp; Item Updates</text>
+      <text x="0" y="42" fill="#34d399" font-family="sans-serif" font-size="12">✔ Multi-Language &amp; Dietary Tags</text>
+      <text x="0" y="68" fill="#34d399" font-family="sans-serif" font-size="12">✔ High-Res Photos &amp; Chef Notes</text>
+      <text x="0" y="94" fill="#34d399" font-family="sans-serif" font-size="12">✔ Zero App Install - Works on Safari/Chrome</text>
+      <text x="0" y="120" fill="#34d399" font-family="sans-serif" font-size="12">✔ Direct Kitchen POS &amp; Hosto Sync</text>
+    </g>
+
+    <!-- Action Link -->
+    <g transform="translate(25, 305)">
+      <rect width="380" height="38" rx="8" fill="url(#purple-grad)"/>
+      <text x="190" y="24" fill="#ffffff" font-family="sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle">Explore Live Product at emenu.hosto.app ↗</text>
+    </g>
+  </g>
+</svg>

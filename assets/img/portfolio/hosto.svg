@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="hosto-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a192f"/>
+      <stop offset="100%" stop-color="#112240"/>
+    </linearGradient>
+    <linearGradient id="emerald-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#00d084"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#hosto-bg)"/>
+  
+  <!-- Subtle decorative circles -->
+  <circle cx="750" cy="60" r="160" fill="#10b981" opacity="0.08"/>
+  <circle cx="50" cy="400" r="140" fill="#0284c7" opacity="0.06"/>
+
+  <!-- Main Dashboard Window -->
+  <g transform="translate(45, 35)" filter="url(#shadow)">
+    <!-- Window Frame -->
+    <rect width="710" height="380" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    
+    <!-- Window Header -->
+    <path d="M0 14 Q0 0 14 0 L696 0 Q710 0 710 14 L710 44 L0 44 Z" fill="#0f172a"/>
+    <circle cx="24" cy="22" r="5.5" fill="#ef4444"/>
+    <circle cx="42" cy="22" r="5.5" fill="#f59e0b"/>
+    <circle cx="60" cy="22" r="5.5" fill="#10b981"/>
+    
+    <!-- URL Bar -->
+    <rect x="160" y="11" width="390" height="22" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="355" y="26" fill="#94a3b8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" text-anchor="middle" font-weight="500">🔒 https://hostoapp.com - Hospitality PMS Cloud</text>
+
+    <!-- Sidebar -->
+    <rect x="0" y="44" width="150" height="336" fill="#0f172a"/>
+    
+    <!-- Logo in Sidebar -->
+    <circle cx="32" cy="75" r="12" fill="url(#emerald-grad)"/>
+    <text x="32" y="80" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="bold" text-anchor="middle">H</text>
+    <text x="52" y="80" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" letter-spacing="0.5">Hosto</text>
+    <rect x="104" y="69" width="36" height="15" rx="4" fill="#10b981" opacity="0.2"/>
+    <text x="122" y="80" fill="#10b981" font-family="sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle">SAAS</text>
+
+    <!-- Nav Items -->
+    <rect x="12" y="105" width="126" height="28" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+    <text x="24" y="123" fill="#10b981" font-family="sans-serif" font-size="11" font-weight="600">● Dashboard</text>
+    <text x="24" y="153" fill="#94a3b8" font-family="sans-serif" font-size="11">● Room Bookings</text>
+    <text x="24" y="183" fill="#94a3b8" font-family="sans-serif" font-size="11">● Live Inventory</text>
+    <text x="24" y="213" fill="#94a3b8" font-family="sans-serif" font-size="11">● Housekeeping</text>
+    <text x="24" y="243" fill="#94a3b8" font-family="sans-serif" font-size="11">● POS &amp; Billing</text>
+    <text x="24" y="273" fill="#94a3b8" font-family="sans-serif" font-size="11">● Guest Management</text>
+    <text x="24" y="303" fill="#94a3b8" font-family="sans-serif" font-size="11">● Multi-Property</text>
+    <text x="24" y="333" fill="#94a3b8" font-family="sans-serif" font-size="11">● Analytics &amp; Reports</text>
+
+    <!-- Main Content Area -->
+    <!-- Top Stats Row -->
+    <g transform="translate(170, 60)">
+      <!-- Stat 1 -->
+      <rect x="0" y="0" width="160" height="72" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="16" y="22" fill="#94a3b8" font-family="sans-serif" font-size="10" font-weight="600">TOTAL OCCUPANCY</text>
+      <text x="16" y="52" fill="#10b981" font-family="sans-serif" font-size="24" font-weight="bold">94.2%</text>
+      <text x="96" y="50" fill="#10b981" font-family="sans-serif" font-size="10">▲ +14%</text>
+
+      <!-- Stat 2 -->
+      <rect x="175" y="0" width="160" height="72" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="191" y="22" fill="#94a3b8" font-family="sans-serif" font-size="10" font-weight="600">ACTIVE BOOKINGS</text>
+      <text x="191" y="52" fill="#38bdf8" font-family="sans-serif" font-size="24" font-weight="bold">48</text>
+      <text x="235" y="50" fill="#94a3b8" font-family="sans-serif" font-size="10">Rooms Occupied</text>
+
+      <!-- Stat 3 -->
+      <rect x="350" y="0" width="165" height="72" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="366" y="22" fill="#94a3b8" font-family="sans-serif" font-size="10" font-weight="600">DAILY REVENUE</text>
+      <text x="366" y="52" fill="#fbbf24" font-family="sans-serif" font-size="22" font-weight="bold">₹1,84,500</text>
+    </g>
+
+    <!-- Room Status Matrix Preview -->
+    <g transform="translate(170, 146)">
+      <rect x="0" y="0" width="515" height="216" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="18" y="26" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="700">Live Resort Room Inventory &amp; Stays</text>
+      <text x="385" y="26" fill="#10b981" font-family="sans-serif" font-size="11" font-weight="600">● Live Cloud Sync</text>
+      
+      <!-- Room Grid -->
+      <g transform="translate(18, 42)">
+        <rect x="0" y="0" width="112" height="68" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+        <text x="10" y="20" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold">Villa 101 (Pool)</text>
+        <rect x="10" y="29" width="60" height="16" rx="3" fill="#10b981" opacity="0.25"/>
+        <text x="40" y="41" fill="#10b981" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">OCCUPIED</text>
+        <text x="10" y="58" fill="#94a3b8" font-family="sans-serif" font-size="9">Guest: Alex M.</text>
+
+        <rect x="122" y="0" width="112" height="68" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+        <text x="132" y="20" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold">Villa 102 (Garden)</text>
+        <rect x="132" y="29" width="60" height="16" rx="3" fill="#10b981" opacity="0.25"/>
+        <text x="162" y="41" fill="#10b981" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">OCCUPIED</text>
+        <text x="132" y="58" fill="#94a3b8" font-family="sans-serif" font-size="9">Guest: Sarah K.</text>
+
+        <rect x="244" y="0" width="112" height="68" rx="6" fill="#1e293b" stroke="#0284c7" stroke-width="1.5"/>
+        <text x="254" y="20" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold">Suite 201 (Deluxe)</text>
+        <rect x="254" y="29" width="60" height="16" rx="3" fill="#0284c7" opacity="0.25"/>
+        <text x="284" y="41" fill="#38bdf8" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">AVAILABLE</text>
+        <text x="254" y="58" fill="#94a3b8" font-family="sans-serif" font-size="9">Ready for Check-in</text>
+
+        <rect x="366" y="0" width="112" height="68" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+        <text x="376" y="20" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold">Suite 202 (Balcony)</text>
+        <rect x="376" y="29" width="60" height="16" rx="3" fill="#f59e0b" opacity="0.25"/>
+        <text x="406" y="41" fill="#fbbf24" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">CLEANING</text>
+        <text x="376" y="58" fill="#94a3b8" font-family="sans-serif" font-size="9">Housekeeping in queue</text>
+      </g>
+
+      <!-- Bottom Quick Actions Banner -->
+      <g transform="translate(18, 126)">
+        <rect x="0" y="0" width="478" height="74" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+        <text x="18" y="25" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">✨ Complete Hotel &amp; Resort Management System</text>
+        <text x="18" y="44" fill="#94a3b8" font-family="sans-serif" font-size="10.5">Automated Check-in, Direct Booking Engine, GST Invoicing &amp; WhatsApp Notifications</text>
+        <rect x="360" y="38" width="104" height="26" rx="5" fill="url(#emerald-grad)"/>
+        <text x="412" y="55" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">hostoapp.com ↗</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -4,9 +4,10 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Portfolio Details - TeqMates Bootstrap Template</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <title>Portfolio &amp; SaaS Showcase - TeqMates</title>
+  <meta name="description" content="Explore TeqMates' proprietary SaaS innovations (Hosto PMS, eMenu QR) and client success stories including Kozmocart e-commerce and Pommastore mobile app.">
+  <meta name="keywords" content="TeqMates, Hosto, hostoapp.com, emenu.hosto.app, kozmocart.com, pommastore, mobile app development, hospitality software">
+  <link rel="canonical" href="https://teqmates.in/portfolio-details.html">
 
   <!-- Favicons -->
   <link href="assets/img/logo.png" rel="icon">
@@ -42,25 +43,28 @@
     <div class="container-fluid container-xl position-relative d-flex align-items-center">
 
       <a href="index.html" class="logo d-flex align-items-center me-auto">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <img src="assets/img/logo.png" alt="">
-        <h1 class="sitename">TeqMates</h1>
+        <div class="teqmates-brand" style="display: flex; flex-direction: column; line-height: 0.85; font-family: 'Nunito', sans-serif; font-weight: 800; color: #000000; text-transform: uppercase; letter-spacing: -0.5px;">
+          <div style="font-size: 32px; display: flex; align-items: center;">
+            T<span style="color: #00d084; font-size: 36px; font-weight: 900; margin-left: -1px; margin-right: 1px; display: inline-block; transform: scaleY(1.1);">E</span>Q
+          </div>
+          <div style="font-size: 32px; letter-spacing: 1px;">MATES</div>
+          <div style="font-size: 9.5px; font-weight: 600; letter-spacing: 3.5px; margin-top: 4px; color: #333;">CODE YOUR VIBE</div>
+        </div>
       </a>
 
       <nav id="navmenu" class="navmenu">
         <ul>
-          <li><a href="#hero">Home<br></a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#team">Team</a></li>
-          <li><a href="blog.html">Blog</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#products">SaaS Products</a></li>
+          <li><a href="index.html#portfolio">Our Clients</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
-      <a class="btn-getstarted flex-md-shrink-0" href="index.html#about">Get Started</a>
+      <a class="btn-getstarted flex-md-shrink-0" href="index.html#getStartedModal" data-bs-toggle="modal">Get Started</a>
 
     </div>
   </header>
@@ -73,8 +77,8 @@
         <div class="container">
           <div class="row d-flex justify-content-center text-center">
             <div class="col-lg-8">
-              <h1>Portfolio Details</h1>
-              <p class="mb-0">Odio et unde deleniti. Deserunt numquam exercitationem. Officiis quo odio sint voluptas consequatur ut a odio voluptatem. Sit dolorum debitis veritatis natus dolores. Quasi ratione sint. Sit quaerat ipsum dolorem.</p>
+              <h1>Featured Products &amp; Client Projects</h1>
+              <p class="mb-0">Discover our proprietary SaaS platforms including Hosto PMS and eMenu QR solutions, alongside high-performance client applications like Kozmocart and Pommastore mobile app.</p>
             </div>
           </div>
         </div>
@@ -97,14 +101,14 @@
         <div class="row gy-4">
 
           <div class="col-lg-8">
-            <div class="portfolio-details-slider swiper init-swiper">
+            <div class="portfolio-details-slider swiper init-swiper" style="border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.08);">
 
               <script type="application/json" class="swiper-config">
                 {
                   "loop": true,
                   "speed": 600,
                   "autoplay": {
-                    "delay": 5000
+                    "delay": 4000
                   },
                   "slidesPerView": "auto",
                   "pagination": {
@@ -118,19 +122,19 @@
               <div class="swiper-wrapper align-items-center">
 
                 <div class="swiper-slide">
-                  <img src="assets/img/portfolio/app-1.jpg" alt="">
+                  <img src="assets/img/portfolio/hosto.svg" alt="Hosto Hospitality Management SaaS">
                 </div>
 
                 <div class="swiper-slide">
-                  <img src="assets/img/portfolio/product-1.jpg" alt="">
+                  <img src="assets/img/portfolio/emenu.svg" alt="eMenu Smart Contactless Digital QR Menu">
                 </div>
 
                 <div class="swiper-slide">
-                  <img src="assets/img/portfolio/branding-1.jpg" alt="">
+                  <img src="assets/img/portfolio/kozmocart.svg" alt="Kozmocart E-Commerce Platform">
                 </div>
 
                 <div class="swiper-slide">
-                  <img src="assets/img/portfolio/books-1.jpg" alt="">
+                  <img src="assets/img/portfolio/pommastore.svg" alt="Pommastore Web and Mobile App">
                 </div>
 
               </div>
@@ -139,19 +143,24 @@
           </div>
 
           <div class="col-lg-4">
-            <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
-              <h3>Project information</h3>
-              <ul>
-                <li><strong>Category</strong>: Web design</li>
-                <li><strong>Client</strong>: ASU Company</li>
-                <li><strong>Project date</strong>: 01 March, 2020</li>
-                <li><strong>Project URL</strong>: <a href="#">www.example.com</a></li>
+            <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200" style="background: #f8fafc; border-radius: 16px; padding: 28px; border: 1px solid #e2e8f0;">
+              <h3>Showcase Overview</h3>
+              <ul style="list-style: none; padding-left: 0;">
+                <li class="mb-2"><strong>Core Expertise</strong>: SaaS Architecture, E-Commerce, Mobile Apps</li>
+                <li class="mb-2"><strong>Hosto SaaS</strong>: <a href="https://hostoapp.com" target="_blank" rel="noopener">hostoapp.com ↗</a></li>
+                <li class="mb-2"><strong>eMenu App</strong>: <a href="https://emenu.hosto.app" target="_blank" rel="noopener">emenu.hosto.app ↗</a></li>
+                <li class="mb-2"><strong>Kozmocart</strong>: <a href="https://kozmocart.com" target="_blank" rel="noopener">kozmocart.com ↗</a></li>
+                <li class="mb-2"><strong>Pommastore</strong>: <a href="https://pommastore.com" target="_blank" rel="noopener">pommastore.com ↗</a></li>
+                <li><strong>Mobile Platforms</strong>: iOS &amp; Android Apps</li>
               </ul>
             </div>
-            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
-              <h2>Exercitationem repudiandae officiis neque suscipit</h2>
-              <p>
-                Autem ipsum nam porro corporis rerum. Quis eos dolorem eos itaque inventore commodi labore quia quia. Exercitationem repudiandae officiis neque suscipit non officia eaque itaque enim. Voluptatem officia accusantium nesciunt est omnis tempora consectetur dignissimos. Sequi nulla at esse enim cum deserunt eius.
+            <div class="portfolio-description mt-4" data-aos="fade-up" data-aos-delay="300">
+              <h2 style="font-size: 1.4rem; font-weight: 700; color: #012970;">Engineering Scalable Digital Products</h2>
+              <p style="color: #475569; line-height: 1.7;">
+                At TeqMates, we engineer end-to-end digital solutions from concept to cloud deployment. Our proprietary software suite includes <strong>Hosto</strong>, a complete cloud hospitality property management system for resorts and hotels, and <strong>eMenu</strong>, an innovative contactless QR digital menu.
+              </p>
+              <p style="color: #475569; line-height: 1.7;">
+                We also craft premier commercial software for leading clients, including the high-concurrency marketplace <strong>Kozmocart</strong> and the multi-platform shopping ecosystem <strong>Pommastore</strong> with its dedicated iOS &amp; Android mobile apps.
               </p>
             </div>
           </div>

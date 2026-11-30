@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="kozmo-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c192c"/>
+      <stop offset="100%" stop-color="#162e4d"/>
+    </linearGradient>
+    <linearGradient id="blue-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="accent-cart" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+    <filter id="shadow-kozmo" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#kozmo-bg)"/>
+  
+  <circle cx="720" cy="80" r="150" fill="#2563eb" opacity="0.12"/>
+  <circle cx="80" cy="380" r="140" fill="#38bdf8" opacity="0.08"/>
+
+  <!-- Browser Window Frame -->
+  <g transform="translate(45, 30)" filter="url(#shadow-kozmo)">
+    <rect width="710" height="390" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+    
+    <!-- Window Bar -->
+    <path d="M0 14 Q0 0 14 0 L696 0 Q710 0 710 14 L710 42 L0 42 Z" fill="#090d16"/>
+    <circle cx="22" cy="21" r="5" fill="#ef4444"/>
+    <circle cx="38" cy="21" r="5" fill="#f59e0b"/>
+    <circle cx="54" cy="21" r="5" fill="#10b981"/>
+    
+    <!-- URL Field -->
+    <rect x="150" y="10" width="410" height="22" rx="6" fill="#1e293b"/>
+    <text x="355" y="25" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="11" text-anchor="middle" font-weight="500">🔒 https://kozmocart.com - Next-Gen E-Commerce</text>
+
+    <!-- Store Navigation Bar -->
+    <g transform="translate(0, 42)">
+      <rect width="710" height="54" fill="#111c2e" stroke="#1e293b" stroke-width="1"/>
+      
+      <!-- Brand Logo -->
+      <text x="24" y="34" fill="#38bdf8" font-family="'Segoe UI', sans-serif" font-size="20" font-weight="900" letter-spacing="-0.5">KOZMO<tspan fill="#ffffff">CART</tspan></text>
+      
+      <!-- Search Input -->
+      <rect x="180" y="12" width="280" height="30" rx="15" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="200" y="31" fill="#64748b" font-family="sans-serif" font-size="11">Search products, brands and deals...</text>
+      
+      <!-- Links -->
+      <text x="490" y="32" fill="#cbd5e1" font-family="sans-serif" font-size="11" font-weight="600">Categories</text>
+      <text x="560" y="32" fill="#cbd5e1" font-family="sans-serif" font-size="11" font-weight="600">Deals 🔥</text>
+
+      <!-- Cart Button with Counter -->
+      <rect x="618" y="12" width="72" height="30" rx="8" fill="url(#blue-grad)"/>
+      <text x="646" y="31" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold">🛒 Cart</text>
+      <circle cx="682" cy="12" r="8" fill="#ef4444"/>
+      <text x="682" y="16" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">3</text>
+    </g>
+
+    <!-- Promo Banner -->
+    <g transform="translate(24, 110)">
+      <rect width="662" height="70" rx="10" fill="url(#blue-grad)"/>
+      <text x="24" y="30" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="800">Super Fast E-Commerce Experience</text>
+      <text x="24" y="50" fill="#e0f2fe" font-family="sans-serif" font-size="11">Engineered by TeqMates with instant search, fast checkout &amp; high-volume scalability.</text>
+      <rect x="540" y="20" width="100" height="30" rx="6" fill="#ffffff"/>
+      <text x="590" y="39" fill="#1e40af" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Shop Deals</text>
+    </g>
+
+    <!-- Product Cards Grid -->
+    <g transform="translate(24, 195)">
+      <!-- Product 1 -->
+      <g transform="translate(0, 0)">
+        <rect width="206" height="135" rx="8" fill="#162235" stroke="#25354e" stroke-width="1"/>
+        <rect x="10" y="10" width="186" height="60" rx="6" fill="#1e2e45"/>
+        <text x="103" y="44" font-size="26" text-anchor="middle">🎧</text>
+        <rect x="14" y="14" width="46" height="15" rx="3" fill="#ef4444"/>
+        <text x="37" y="25" fill="#ffffff" font-family="sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle">25% OFF</text>
+        <text x="12" y="88" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold">Wireless Studio Headphones</text>
+        <text x="12" y="104" fill="#38bdf8" font-family="sans-serif" font-size="12" font-weight="bold">₹2,499 <tspan fill="#64748b" font-size="10" text-decoration="line-through">₹3,299</tspan></text>
+        <rect x="135" y="98" width="60" height="24" rx="4" fill="url(#blue-grad)"/>
+        <text x="165" y="114" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">+ Add</text>
+      </g>
+
+      <!-- Product 2 -->
+      <g transform="translate(228, 0)">
+        <rect width="206" height="135" rx="8" fill="#162235" stroke="#25354e" stroke-width="1"/>
+        <rect x="10" y="10" width="186" height="60" rx="6" fill="#1e2e45"/>
+        <text x="103" y="44" font-size="26" text-anchor="middle">⌚</text>
+        <rect x="14" y="14" width="54" height="15" rx="3" fill="#10b981"/>
+        <text x="41" y="25" fill="#ffffff" font-family="sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle">FEATURED</text>
+        <text x="12" y="88" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold">Smart Fitness Tracker Pro</text>
+        <text x="12" y="104" fill="#38bdf8" font-family="sans-serif" font-size="12" font-weight="bold">₹1,899 <tspan fill="#64748b" font-size="10" text-decoration="line-through">₹2,999</tspan></text>
+        <rect x="135" y="98" width="60" height="24" rx="4" fill="url(#blue-grad)"/>
+        <text x="165" y="114" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">+ Add</text>
+      </g>
+
+      <!-- Product 3 -->
+      <g transform="translate(456, 0)">
+        <rect width="206" height="135" rx="8" fill="#162235" stroke="#25354e" stroke-width="1"/>
+        <rect x="10" y="10" width="186" height="60" rx="6" fill="#1e2e45"/>
+        <text x="103" y="44" font-size="26" text-anchor="middle">👟</text>
+        <rect x="14" y="14" width="48" height="15" rx="3" fill="#f59e0b"/>
+        <text x="38" y="25" fill="#ffffff" font-family="sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle">POPULAR</text>
+        <text x="12" y="88" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold">Urban Performance Running Shoes</text>
+        <text x="12" y="104" fill="#38bdf8" font-family="sans-serif" font-size="12" font-weight="bold">₹3,199 <tspan fill="#64748b" font-size="10" text-decoration="line-through">₹4,499</tspan></text>
+        <rect x="135" y="98" width="60" height="24" rx="4" fill="url(#blue-grad)"/>
+        <text x="165" y="114" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">+ Add</text>
+      </g>
+    </g>
+
+    <!-- Bottom Features Ribbon -->
+    <g transform="translate(24, 342)">
+      <rect width="662" height="34" rx="6" fill="#090d16"/>
+      <text x="40" y="22" fill="#10b981" font-family="sans-serif" font-size="10.5">🔒 100% Secure Checkout</text>
+      <text x="220" y="22" fill="#38bdf8" font-family="sans-serif" font-size="10.5">⚡ Instant Multi-Gateway Payments</text>
+      <text x="440" y="22" fill="#fbbf24" font-family="sans-serif" font-size="10.5">📦 Automated Order Fulfillment</text>
+    </g>
+  </g>
+</svg>
